@@ -1,5 +1,4 @@
 # CleanCode
-<img width="330" alt="image" src="https://github.com/HJC96/CleanCode/assets/87226129/5576e58d-0a3a-4d69-b40e-e73d2e56eae4">
 
 ## 스터디 목적
 시스템 유지보수를 통해 코드 품질의 중요성을 깨달았습니다. 이 경험을 바탕으로 단순히 동작‘만’하는 코드를 넘어서, 가독성이 높은 코드를 작성하고자 개발자 지인과 함께 스터디를 시작했습니다.
@@ -20,3 +19,8 @@
 10. [클래스](https://github.com/HJC96/CleanCode/blob/main/%EB%82%B4%EC%9A%A9/10.%20%ED%81%B4%EB%9E%98%EC%8A%A4.md)
 11. [시스템](https://github.com/HJC96/CleanCode/blob/main/%EB%82%B4%EC%9A%A9/11.%20%EC%8B%9C%EC%8A%A4%ED%85%9C.md)
 12. [창발성](https://github.com/HJC96/CleanCode/blob/main/%EB%82%B4%EC%9A%A9/12.%20%EC%B0%BD%EB%B0%9C%EC%84%B1.md)
+
+---
+
+## 출처
+로버트 C. 마틴, 『클린 코드』를 읽으며 공부했습니다. 책의 문장이나 예제 코드를 옮기지 않고, 이해한 내용을 제 말과 직접 만든 예제로 정리했습니다. 예제는 설명을 위한 조각이라 그대로 실행되지 않는 것도 있습니다.
